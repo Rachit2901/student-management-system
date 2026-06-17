@@ -10,15 +10,16 @@ class Student:
 
         
        
-x=None  
-print("WELCOME")
-print("enter choice")    
-print("1. Add students")
-print("2. View students")
-print("3.search student")
-print("4.exit")
+
 
 while True:
+    x=None  
+    print("WELCOME")
+    print("enter choice")    
+    print("1. Add students")
+    print("2. View students")
+    print("3.search student")
+    print("4.exit")
     x=int(input("enter choice"))
     if(x==1):
         name=str(input("enter name:"))
